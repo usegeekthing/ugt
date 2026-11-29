@@ -2,6 +2,14 @@
 
 Every release of `ugt`, newest first. Each section is the release's notes on GitHub.
 
+## 0.3.4 - 2026-11-29
+
+### Install
+
+- Install on Windows with one setup program, `ugt-setup-windows.exe`, attached to each release. It resolves its package sources explicitly, and its shortcuts match what setup installed.
+- The installers connect your AI app first, so setup's "Ready" is the last word, and they end on one next step: the saved project, or Open in UGT on usegeekthing.com. `ugt connect` says to restart the app or open a new chat to use UGT.
+- The skill can also arrive from usegeekthing.com/SKILL.md. Without the helper, the agent asks, installs it, and carries on with your task in the same chat. A restart is kept for steps that need one, such as Windows finishing WSL, with a checkpoint first.
+
 ## 0.3.3 - 2026-11-11
 
 ### Project workflow
